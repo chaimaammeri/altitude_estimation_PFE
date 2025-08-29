@@ -1,0 +1,20 @@
+# Ignorer datasets lourds
+*.jpg
+*.png
+*.mp4
+*.zip
+*.avi
+*.mov
+Avionav_dataset/
+train_original/
+test_original/
+metadata*.json
+
+# Ignorer fichiers système
+.DS_Store
+Thumbs.db
+
+# Ignorer caches Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
